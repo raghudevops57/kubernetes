@@ -5,4 +5,4 @@ metadata:
 spec:
   containers:
     - name: nginx
-      image: nginx
+      image: centos/nginx-18-centos7
