@@ -1,7 +1,7 @@
 kind: Pod
 apiVersion: v1
 metadata:
-  name: new3
+  name: new5
 spec:
   containers:
     - name: mysql
@@ -9,7 +9,7 @@ spec:
       env:
         - name: MYSQL_ROOT_PASSWORD
           valueFrom:
-            configMapKeyRef:
+            secretKeyRef:
               key: MYSQL_ROOT_PASSWORD
               name: sample
 ---
@@ -24,11 +24,11 @@ data:
 kind: Pod
 apiVersion: v1
 metadata:
-  name: new4
+  name: new6
 spec:
   containers:
     - name: mysql
       image: mysql
       envFrom:
-        - configMapRef:
+        - secretRef:
             name: sample
