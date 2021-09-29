@@ -42,5 +42,4 @@ spec:
     - protocol: TCP
       port: 80
       targetPort: 80
-      nodePort: 10000
-      
+      nodePort: 30001
