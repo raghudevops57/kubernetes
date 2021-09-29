@@ -3,7 +3,7 @@ kind: PersistentVolumeClaim
 metadata:
   name: demo
 spec:
-  storageClassName: ssd
+  storageClassName: hdd
   accessModes:
     - ReadWriteOnce
   resources:
