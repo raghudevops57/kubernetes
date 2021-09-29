@@ -6,6 +6,7 @@ spec:
   containers:
     - name: nginx
       image: rkalluru/d57-nginx
+      imagePullPolicy: Always
       livenessProbe:
         httpGet:
           path: /
