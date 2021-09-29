@@ -34,3 +34,21 @@ spec:
         limits:
           memory: "128Mi"
           cpu: "500m"
+---
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: httpd
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      tier: frontend
+  template:
+    metadata:
+      labels:
+        tier: frontend
+    spec:
+      containers:
+        - name: nginx
+          image: rkalluru/d57-nginx
