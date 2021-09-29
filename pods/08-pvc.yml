@@ -3,7 +3,7 @@ kind: PersistentVolumeClaim
 metadata:
   name: demo
 spec:
-  storageClassName: hdd
+  storageClassName: gp2
   accessModes:
     - ReadWriteOnce
   resources:
