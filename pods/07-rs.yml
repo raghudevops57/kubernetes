@@ -8,6 +8,9 @@ spec:
     matchLabels:
       tier: frontend
   template:
+    metadata:
+      labels:
+        tier: frontend
     spec:
       containers:
         - name: nginx
