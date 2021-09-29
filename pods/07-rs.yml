@@ -15,3 +15,22 @@ spec:
       containers:
         - name: nginx
           image: rkalluru/d57-nginx
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-1
+  labels:
+    tier: frontend
+spec:
+  containers:
+    - name: nginx
+      image: rkalluru/d57-nginx
+      imagePullPolicy: Always
+      resources:
+        requests:
+          memory: "64Mi"
+          cpu: "250m"
+        limits:
+          memory: "128Mi"
+          cpu: "500m"
