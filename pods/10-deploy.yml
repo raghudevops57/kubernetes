@@ -17,4 +17,4 @@ spec:
           image: rkalluru/d57-nginx
           env:
             - name: URL
-              value: yahoo.com
+              value: google.com
