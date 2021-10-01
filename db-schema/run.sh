@@ -4,5 +4,5 @@ cd /opt/mysql-main
 mysql -h mysql -uroot -ppassword <shipping.sql
 
 cd /opt/mongodb-main
-mongo <catalogue.js
-monngo <users.js
+mongo --host mongo-mongodb  <catalogue.js
+mongo --host mongo-mongodb  <users.js
