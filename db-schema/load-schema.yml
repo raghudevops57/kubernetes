@@ -9,5 +9,5 @@ spec:
         - name: schema
           image: 596529081649.dkr.ecr.us-east-1.amazonaws.com/schema
           imagePullPolicy: Always
-
+      restartPolicy: Never
 
