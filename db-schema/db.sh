@@ -11,7 +11,7 @@ yum install -y mongodb-org
 
 cd /opt
 curl -s -L -o /tmp/mongodb.zip "https://github.com/roboshop-devops-project/mongodb/archive/main.zip"
-umzip -o /tmp/mongodb.zip
+unzip -o /tmp/mongodb.zip
 
 echo '[mysql57-community]
 name=MySQL 5.7 Community Server
@@ -22,4 +22,4 @@ gpgcheck=0' > /etc/yum.repos.d/mysql.repo
 yum install mysql-community-client -y
 cd /opt
 curl -s -L -o /tmp/mysql.zip "https://github.com/roboshop-devops-project/mysql/archive/main.zip"
-umzip -o /tmp/mysql.zip
+unzip -o /tmp/mysql.zip
